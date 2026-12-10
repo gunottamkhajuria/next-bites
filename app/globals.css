@@ -138,3 +138,39 @@ a.card {
   padding-left: 1.25rem;
   line-height: 1.8;
 }
+/* ---- Part 3: loading / not-found / error states ---- */
+.state-msg {
+  padding: 3rem 0;
+  text-align: center;
+  opacity: 0.7;
+}
+
+.state-box {
+  text-align: center;
+  padding: 4rem 1.5rem;
+}
+
+.state-emoji {
+  font-size: 4rem;
+}
+
+.state-box p {
+  opacity: 0.75;
+  margin-bottom: 1.5rem;
+}
+
+.state-btn {
+  display: inline-block;
+  padding: 0.7rem 1.25rem;
+  font-size: 1rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid rgba(128, 128, 128, 0.5);
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.state-btn:hover {
+  background: rgba(128, 128, 128, 0.15);
+}
