@@ -1,8 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍲 NextBites
+
+A little recipe site built with **Next.js + TypeScript** — Part 1 of the Kalvium "Build a Project: NextBites" assignment (repo setup + home page).
+
+## What's here
+
+- A typed, reusable [`RecipeCard`](app/components/RecipeCard.tsx) component (its `recipe` prop is typed with the [`Recipe`](app/data/recipes.ts) type — no `any`)
+- Recipe data + the `Recipe` type in one source of truth: [`app/data/recipes.ts`](app/data/recipes.ts)
+- A data-driven home page ([`app/page.tsx`](app/page.tsx)) that `.map()`s the recipes into cards with stable `key`s, laid out in a responsive CSS grid (`repeat(auto-fill, minmax(230px, 1fr))`)
+- A shared nav bar in [`app/layout.tsx`](app/layout.tsx) that appears on every page
 
 ## Getting Started
 
-First, run the development server:
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to see the recipe grid.
 
 ```bash
 npm run dev
