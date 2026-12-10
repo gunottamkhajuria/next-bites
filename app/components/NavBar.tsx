@@ -1,7 +1,11 @@
+import Link from "next/link";
+
 export default function NavBar() {
   return (
     <nav className="nav">
-      <span className="nav-logo">🍲 NextBites</span>
+      <Link href="/" className="nav-logo">
+        🍲 NextBites
+      </Link>
     </nav>
   );
 }
